@@ -14,11 +14,23 @@ Hello this is my first writeup in Pen testing and CTF in TryHackMe. I will get s
 ****and result is :-
        Open 10.10.37.236:22
        Open 10.10.37.236:80
+
        
 
 
 
     there are 2 ports open on this machine, open browser and write ip machine, and open this page 
+
+
+![road](https://user-images.githubusercontent.com/101402676/236389845-7553fc90-0dd4-48ee-9dac-d4721dbf7ecf.png)
+
+
+
+
+
+
+
+
 
 
 
@@ -46,17 +58,70 @@ result:-
 write in the URL path /V2, it opened login page, but we don't have account. i tried some of vulnerability but didn't get any. in here regist as regular user and browse profile 
 
 
-after enter edit profile 
-
-
-
-
-  
+after enter edit profile note that in in the last line of page let admin email. 
+![road2 ](https://user-images.githubusercontent.com/101402676/236391511-44c11539-f57f-4841-b969-6a9106242974.png)
 
 
 
 
 
+  we can use this while changeing password by intercept it with burp suite or reload page by inspect. going to reset user on the left and write 
+ admin@sky.thm and change password. then logout with regular user and login as admin user 
+![road 3](https://user-images.githubusercontent.com/101402676/236392591-fbf29cd9-1b89-43f3-a402-00c6125bd054.png)
+
+admin login  user 
+![road4 ](https://user-images.githubusercontent.com/101402676/236393273-71d59327-12ff-40e6-8c76-f9bcce60e062.png)
+
+
+
+
+we now on another user 
+![road5](https://user-images.githubusercontent.com/101402676/236393773-b86f3e60-cfaf-405f-886a-8305be67b094.png)
+
+enter profile page in the last page we can upload shell to get our reverse shell, we can now get get reverse shell via this link https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php copy this and paste on your machne, change ip address to your ip machine and upload this script on website  
+
+
+
+
+![road7](https://user-images.githubusercontent.com/101402676/236397928-e24ea8bb-dbc0-483a-9169-715234c33114.png)
+
+
+
+do this steps:-
+
+write on your terminal  nc -nvlp 1234 
+upload your script on website 
+going to this path /v2/profileimages/revshell.php
+
+
+
+![road8](https://user-images.githubusercontent.com/101402676/236398555-4b84f6da-c2bc-4613-8199-14e35484cbf4.png)
+
+
+Now we get reverse shell 
+
+
+write this command  python3 -c 'import pty;pty.spawn("/bin/bash")'    which uses Python to spawn a better featured bash shell
+
+
+![road9](https://user-images.githubusercontent.com/101402676/236399267-96704b20-f00f-47ac-90ef-3558232f6af4.png)
+
+now we get better bash shell 
+
+the first mission is get user.txt, this is in webdevoloper user 
+ging to /home/webdeveloper/user.txt 
+
+![road10](https://user-images.githubusercontent.com/101402676/236400136-5a524ef2-553d-4a53-ab09-0ae39de3ff8b.png)
+
+
+
+
+now we get the first flag !!!!
+
+
+we need transfer from ww-data user to webdevoloper user, open /etc/passwd  note there are 2 database created on this system 
+
+![road11](https://user-images.githubusercontent.com/101402676/236402133-ba18d375-814a-4f0c-ba4a-f8e8e8385af3.png)
 
 
 
