@@ -126,4 +126,47 @@ we need transfer from ww-data user to webdevoloper user, open /etc/passwd  note 
 
 
 
+i decided to open mongodb, write in terminal mongo 
+![road12](https://user-images.githubusercontent.com/101402676/236403445-0e8d8d9e-da77-4b31-9e3f-25474609a189.png)
+
+
+
+write show dbs to list the available databases. The backup database looks the most interesting
+
+
+![road13](https://user-images.githubusercontent.com/101402676/236404005-d01f7a40-5deb-4e26-83f5-439ad87885a2.png)
+
+
+enter backup 
+
+![road14](https://user-images.githubusercontent.com/101402676/236404203-c77a1678-c6de-4bf8-81f2-b2dc5602ebdd.png)
+
+
+Enter show collections;to list the tables on the database. We find a table user which could be interesting
+
+![road15](https://user-images.githubusercontent.com/101402676/236404744-76095585-beda-422d-8421-6ca3fae1c175.png)
+
+
+
+Enter db.user.find(); to read the contents of the table. Bam! we obtain passwords for the user webdeveloper
+
+![road16](https://user-images.githubusercontent.com/101402676/236405065-80b067f8-a35c-483b-b227-7d36366872d7.png)
+
+
+now we get the password of web devoloper user, we can get with ssh 
+write ssh webdevoloper@ip enter and then enter password 
+
+![road17](https://user-images.githubusercontent.com/101402676/236405994-97904a2c-a355-41ac-a3b5-c330bd4253bd.png)
+
+
+
+now we want to know the privilege of webdevoloper user, write sudo -l 
+
+![road18](https://user-images.githubusercontent.com/101402676/236406304-1b92625b-359f-4003-b457-f421253c4894.png)
+
+
+
+
+
+
 
