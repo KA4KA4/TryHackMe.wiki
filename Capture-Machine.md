@@ -41,16 +41,62 @@ POC :-
 
 
 1)open foxy proxy.
+
+
 ![5](https://user-images.githubusercontent.com/101402676/236547182-c4703a63-010c-4fd9-902b-eb2d0a44b9f3.png)
 
 
 
+
+
+
+
+
+
 2)open burpsuite.
+
+
+
+
 ![6](https://user-images.githubusercontent.com/101402676/236547656-16a89874-4a35-4e9f-8bb2-99b788be8d1b.png)
 
 
 
-3)goto proxy and turn on intercept of login page. 
+3)goto proxy and turn on intercept and reload login page.
+
+![7](https://user-images.githubusercontent.com/101402676/236548594-d925dbe8-827f-42ed-a312-d255b47075e3.png)
+
+
+4)now we gettraffic of login page send it to intruder by right click then send to intruder
+
+![8](https://user-images.githubusercontent.com/101402676/236550343-8b427a75-8ec3-4750-9047-aa74f1cfe6fc.png)
+
+
+
+press clear 
+
+![9](https://user-images.githubusercontent.com/101402676/236550926-67c26034-c355-463f-bc36-1ea20458ff81.png)
+
+
+
+double click on username and click add 
+
+![10](https://user-images.githubusercontent.com/101402676/236551804-2f96ee78-1c2a-4dea-9bc6-9b3f27415087.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 
  
 
