@@ -164,6 +164,15 @@ now we want to know the privilege of webdevoloper user, write sudo -l
 
 ![road18](https://user-images.githubusercontent.com/101402676/236406304-1b92625b-359f-4003-b457-f421253c4894.png)
 
+LDPRELOAD:-
+  any program run Linux operating system need to be loading for libraries to start work, because it needs these libraries when start or run.
+  Ld preload give to the program the libraries that program need it while running. 
+  Ld preload vulnerability exist when give Ld preload variable malicious program and this led to be root. 
+  Note that Ld preload when running it running as root user. 
+
+
+now we need to run script with c programming language 
+
 
 
 
