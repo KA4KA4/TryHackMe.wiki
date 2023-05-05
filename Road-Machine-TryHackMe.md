@@ -7,11 +7,11 @@ Hello this is my first writeup in Pen testing and CTF in TryHackMe. I will get s
 
 
 
-**** first thing happens in pen testing and ctf is reconnaissance. so, i used rustscan tool via this command:-
+ first thing happens in pen testing and ctf is reconnaissance. so, i used rustscan tool via this command:-
        rustscan -a 10.10.37.236
 
 
-****and result is :-
+and result is :-
        Open 10.10.37.236:22
        Open 10.10.37.236:80
 
