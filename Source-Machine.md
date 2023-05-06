@@ -107,6 +107,24 @@ this is the first flag 👍
 
 
 
+Since we are a root user we don't need prvilage scalations so enter root and open root.txt file and will get root flag 
+
+
+
+
+![12](https://user-images.githubusercontent.com/101402676/236615468-3d965c12-8f5a-4b6d-9421-3dfa7bf2ed7a.png)
+
+
+
+
+
+now we get root flag 🥇 
+
+
+
+see you later thankyou. 
+
+
 
  
  
