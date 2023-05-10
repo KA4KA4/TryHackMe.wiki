@@ -18,6 +18,12 @@ Q-Scan the machine. How many ports are open?
 
 
 
+***
+
+
+
+
+
 
 
 
@@ -46,11 +52,15 @@ write nmap -sV -p 5984 10.10.59.210
 
 
 
+
+
 CouchDB is JSON document NoSQL database and open source , It is also known as Membase.  provides us with a mechanism for storage and recovery of data, It has schema-free Data Schema. It has multiple data access paths to query and manage our JSON documents.
 
 
 
 
+
+***
 
 
 
@@ -66,6 +76,10 @@ Q-What port is the database management system running on?
 
 
 
+***
+
+
+
 Q-What is the version of the management system installed on the server?
 
   Answer >>> 1.6.1   in the same previous image too.
@@ -74,6 +88,8 @@ Q-What is the version of the management system installed on the server?
 
 
 
+
+***
 
 
 
@@ -90,6 +106,105 @@ i searched a lot the path administrator by search in google and write (couchedb 
 
 
 Answer is >>> /_utils
+
+
+
+
+***
+
+
+
+Q-What is the path to list all databases in the web browser of the database management system?
+
+here it wants to list all database ok write the URL that we faund it in the previous question 
+
+
+
+
+![6](https://github.com/KA4KA4/TryHackMe/assets/101402676/8e262ed5-7442-43d9-a383-2191e82c991d)
+
+
+
+
+
+
+Answer is _all_dbs
+
+
+
+
+
+
+***
+
+
+
+Q-What are the credentials found in the web administration tool?
+
+after enter /
+_utils path 
+
+
+
+![7](https://github.com/KA4KA4/TryHackMe/assets/101402676/50818337-9b78-4b41-8ce2-4789e37b797d)
+
+
+
+
+then enter secret 
+
+
+
+
+![8](https://github.com/KA4KA4/TryHackMe/assets/101402676/d290cdad-4cc2-4753-9417-07bc4f00f2c2)
+
+
+
+then click on red line 
+
+
+
+
+
+![9](https://github.com/KA4KA4/TryHackMe/assets/101402676/0e4cd552-3c52-4111-8895-c70bf7cdcd5a)
+
+
+
+
+we found credential of username and password 
+
+
+
+![10](https://github.com/KA4KA4/TryHackMe/assets/101402676/4b86fc69-3c03-457e-aaca-c3c0c3d930ed)
+
+
+
+
+
+remember in the first scan we found port number 22. we can login with ssh with this username and password 👍 
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
