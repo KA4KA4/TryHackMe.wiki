@@ -7,3 +7,16 @@ first start nmap
 
 
 there are two ports open on this machine 
+
+Q-Scan the machine. How many ports are open?
+
+
+  Answer (2)
+
+
+
+
+
+
+### 
+
