@@ -192,6 +192,39 @@ remember in the first scan we found port number 22. we can login with ssh with t
 
 
 
+![11](https://github.com/KA4KA4/TryHackMe/assets/101402676/09eac9ed-4f70-4a7d-8f55-7fc544ec4bf0)
+
+
+
+
+
+now i tried open sudo command but seems like that user does not have privilege sudo command. 
+
+
+
+
+![12](https://github.com/KA4KA4/TryHackMe/assets/101402676/ab3a85dc-1856-489b-bdf2-97eb31865de0)
+
+
+
+
+
+
+
+then tried knowing what is inside crontab but nothing important
+
+
+
+
+
+![13](https://github.com/KA4KA4/TryHackMe/assets/101402676/41dfebc2-18b1-4663-827f-2c337f86a97c)
+
+
+
+
+
+
+
 
 
 
