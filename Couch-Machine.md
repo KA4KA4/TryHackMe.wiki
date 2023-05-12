@@ -180,12 +180,16 @@ Answer >>> atena:t4qfzcc4qN##
 
 
 
-***
 
 
 
 ![10](https://github.com/KA4KA4/TryHackMe/assets/101402676/4b86fc69-3c03-457e-aaca-c3c0c3d930ed)
 
+
+
+
+
+***
 
 
 
