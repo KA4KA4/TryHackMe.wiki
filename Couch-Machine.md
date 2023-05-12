@@ -211,15 +211,46 @@ remember in the first scan we found port number 22. we can login with ssh with t
 
 
 
+
+Q-Compromise the machine and locate user.txt?
+
+
+the first flag is in user 
+
+
+
+
+![14](https://github.com/KA4KA4/TryHackMe/assets/101402676/e23b4629-e77c-4ff1-a388-0007a09229c3)
+
+
+
+Answer >>> THM{1ns3cure_couchdb}
+
+
+
+
+
+
+***
+***
+
+
+
+Privilege Escalation ...
+ 
+
+Q-Escalate privileges and obtain root.txt?
+
+
+
+
+
 now i tried open sudo command but seems like that user does not have privilege sudo command. 
 
 
 
 
 ![12](https://github.com/KA4KA4/TryHackMe/assets/101402676/ab3a85dc-1856-489b-bdf2-97eb31865de0)
-
-
-
 
 
 
@@ -237,6 +268,46 @@ then tried knowing what is inside crontab but nothing important
 
 
 
+after searching not found interesting. 
+
+
+
+
+when open history file user with ls -la found good things 
+
+
+
+
+
+
+![15](https://github.com/KA4KA4/TryHackMe/assets/101402676/a3da5f68-5253-4ff5-9d1c-fd0a258b3da6)
+
+
+
+
+
+
+![16](https://github.com/KA4KA4/TryHackMe/assets/101402676/b64a0a49-abb5-43dc-9418-a94c85d153bf)
+
+
+
+
+
+
+![17](https://github.com/KA4KA4/TryHackMe/assets/101402676/00520399-1ae5-412b-adb9-fe7de56a230b)
+
+
+
+
+we found Docker .
+
+What is Docker ?
+
+Docker is a tool designed to make it easier to create, deploy, and run applications by using containers. Containers allow a developer to package up an application with all of the parts it needs, such as libraries and other dependencies, and deploy it as one package.
+
+
+
+you can also look at this url https://flast101.github.io/docker-privesc/ for more information.
 
 
 
@@ -257,3 +328,6 @@ then tried knowing what is inside crontab but nothing important
 
 
 
+***
+
+***
