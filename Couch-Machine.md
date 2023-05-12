@@ -316,6 +316,24 @@ you can also look at this url https://flast101.github.io/docker-privesc/ for mor
 
 
 
+now we can run dacker and we wil get root 
+
+
+
+
+![18](https://github.com/KA4KA4/TryHackMe/assets/101402676/fde33e41-cd38-4b3f-87c5-aafe2169353b)
+
+
+
+
+
+now we are root . next step search on root.txt file . this file is not in root directory . to find path of file we will search with it via find command 
+
+write 
+
+
+
+![19](https://github.com/KA4KA4/TryHackMe/assets/101402676/d9f56221-e2c2-4429-8cc3-0459586cf534)
 
 
 
@@ -323,11 +341,32 @@ you can also look at this url https://flast101.github.io/docker-privesc/ for mor
 
 
 
+now we now the path of root file 👍  cat the file to get root flag 
 
 
 
 
 
-***
 
-***
+
+![20](https://github.com/KA4KA4/TryHackMe/assets/101402676/2a424846-1521-4bdd-b2d7-0ba84a21a7bc)
+
+
+Answer is THM{RCE_us1ng_Docker_API}
+
+
+
+
+now we get root flag 🥇 
+
+
+
+
+thank you ....
+
+
+
+
+
+
+
