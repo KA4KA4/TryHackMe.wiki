@@ -84,6 +84,16 @@ question is to enumerate user credentials. after searching the result is (auxili
 
 
 
+
+****
+
+
+
+Q- What are the credentials you found?
+
+
+
+
 ![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/60b48953-da9c-4120-81a1-369b4e8569db)
 
 
@@ -106,4 +116,14 @@ write info and then edit rhosts with ip of machine
 
 
 
+then run 
 
+
+
+![8](https://github.com/KA4KA4/TryHackMe/assets/101402676/57a1ef3a-9cb6-4731-9615-9d1ec66cb321)
+
+
+
+result display credintial of username and password 
+
+ Answer >>> postgres:password
