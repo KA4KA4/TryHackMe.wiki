@@ -75,6 +75,16 @@ then search on (postgres)
 the result is all of payloads related of postgresql database. 
 
 
+
+
+
+
+![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/60b48953-da9c-4120-81a1-369b4e8569db)
+
+
+
+
+
 Answer >>> auxiliary/scanner/postgres/postgres_login
 
 
@@ -92,7 +102,6 @@ Q- What are the credentials you found?
 
 
 
-![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/60b48953-da9c-4120-81a1-369b4e8569db)
 
 
 
