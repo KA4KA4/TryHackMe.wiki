@@ -10,6 +10,11 @@ what is RDBMD ?
 
 this is relational database it allow user to build, update, manage and interact with relational database, this stores data as table inside database 
 
+companies use relational database because it can handle a wide range of data formats and process queries efficiently. basically, This allows the user to easily retrieve one or more tables with a single query
+
+
+
+
 
 
 
