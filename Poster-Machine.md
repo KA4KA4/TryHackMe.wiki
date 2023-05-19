@@ -88,5 +88,22 @@ question is to enumerate user credentials. after searching the result is (auxili
 
 
 
+
+use this auxiliary.
+
+
+
+
 ![6](https://github.com/KA4KA4/TryHackMe/assets/101402676/56701560-a238-476c-ab4a-e596c94cffe0)
+
+
+
+write info and then edit rhosts with ip of machine 
+
+
+![7](https://github.com/KA4KA4/TryHackMe/assets/101402676/fd7a03b2-42a2-4eb4-8e3d-6a6e923174eb)
+
+
+
+
 
