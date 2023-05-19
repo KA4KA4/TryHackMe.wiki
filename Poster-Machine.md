@@ -26,7 +26,19 @@ Q- What is the rdbms installed on the server?
 ![2](https://github.com/KA4KA4/TryHackMe/assets/101402676/e1a0f0cc-168e-47db-b29a-21cd487d5615)
 
 
+
 Answer >>> postgresql
+
+
+
+
+****
+
+Q- What port is the rdbms running on?
+
+Answer >>> 5432
+
+
 
 
 
