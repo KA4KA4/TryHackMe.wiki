@@ -34,6 +34,7 @@ Answer >>> postgresql
 
 ****
 
+
 Q- What port is the rdbms running on?
 
 Answer >>> 5432
@@ -41,5 +42,47 @@ Answer >>> 5432
 
 
 
+****
 
+
+
+Q- After starting Metasploit, search for an associated auxiliary module that allows us to enumerate user credentials. What is the full path of the 
+   modules (starting with auxiliary)?
+
+
+
+open metasploit 
+
+
+
+write msfconsole 
+
+![3](https://github.com/KA4KA4/TryHackMe/assets/101402676/46c52320-a748-425e-ac69-481752701d17)
+
+
+
+then search on (postgres)
+
+
+
+
+![4](https://github.com/KA4KA4/TryHackMe/assets/101402676/821f0990-b657-4a6e-91b1-982857fc814f)
+
+
+
+
+
+the result is all of payloads related of postgresql database. 
+
+
+
+
+
+question is to enumerate user credentials. after searching the result is (auxiliary/scanner/postgres/postgres_login)
+
+
+
+
+
+![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/60b48953-da9c-4120-81a1-369b4e8569db)
 
