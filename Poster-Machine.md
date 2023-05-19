@@ -1,6 +1,14 @@
 Hello this is my write up for paster machine, let's start.
 
 
+the machine is talking about RDBMS what is this 
+
+
+what is RDBMD ?
+
+
+
+this is relational database it allow user to build, update, manage and interact with relational database, this stores data as table inside database 
 
 
 
