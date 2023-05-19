@@ -86,3 +86,7 @@ question is to enumerate user credentials. after searching the result is (auxili
 
 ![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/60b48953-da9c-4120-81a1-369b4e8569db)
 
+
+
+![6](https://github.com/KA4KA4/TryHackMe/assets/101402676/56701560-a238-476c-ab4a-e596c94cffe0)
+
