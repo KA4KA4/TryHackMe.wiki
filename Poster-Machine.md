@@ -134,3 +134,19 @@ then run
 result display credintial of username and password 
 
  Answer >>> postgres:password
+
+
+
+
+
+
+
+****
+
+
+
+Q- What is the full path of the module that allows you to execute commands with the proper user credentials (starting with auxiliary)?
+
+in the previous photo we can found the auxiliary
+
+
