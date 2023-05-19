@@ -75,10 +75,8 @@ then search on (postgres)
 the result is all of payloads related of postgresql database. 
 
 
+Answer >>> auxiliary/scanner/postgres/postgres_login
 
-
-
-question is to enumerate user credentials. after searching the result is (auxiliary/scanner/postgres/postgres_login)
 
 
 
