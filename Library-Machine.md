@@ -48,7 +48,39 @@ we get password of this user , lets access via ssh
 
 
 
+
+after that we gert the first flag 
+
+
+
+![7](https://github.com/KA4KA4/TryHackMe/assets/101402676/867f4a87-f4ca-4e40-a639-5ca3e9788c37)
+
+
+
+
  
+
+
+we need the second flag but before we get that we need to privilage esclation to root user 
+
+
+
+lets open bak.py file
+
+
+
+![8](https://github.com/KA4KA4/TryHackMe/assets/101402676/7210fb35-b952-4349-aa73-e4ecb90d7028)
+
+
+
+it seems like this python file, and we can read that , lets write sudo -l to see privilage of this user 
+
+
+
+
+
+
+
 
 
 
