@@ -38,6 +38,15 @@ note that there is user posted on this site  called (meliodas), we can brute for
  
 
 
+we get password of this user , lets access via ssh 
+
+
+
+
+
+![6](https://github.com/KA4KA4/TryHackMe/assets/101402676/b0f9e174-8195-44b1-ba13-d67b237e654e)
+
+
 
  
 
