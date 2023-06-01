@@ -28,6 +28,11 @@ there are 2 ports running on this machine, lets open this brawser and write the 
 
 
 
+![4](https://github.com/KA4KA4/TryHackMe/assets/101402676/90503373-91d3-48d6-87c1-b45607eae3c5)
+
+
+
+
 note that there is user posted on this site  called (meliodas), we can brute force this user by using hydra tool.
 
 
