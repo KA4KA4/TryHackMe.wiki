@@ -89,6 +89,15 @@ it seems like this python file, and we can read that , lets write sudo -l to see
 
 
 
+we can run sudo command with meliodas pasword (iloveyou1)
+
+
+
+
+
+
+
+
 
 
 
