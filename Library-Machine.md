@@ -98,9 +98,47 @@ run bak.py file with sudo command
 
 
 
+it ask for meiodas password 
 
 
 
+
+
+we can add python command inside bak.py file then run file as root 
+
+
+
+![13](https://github.com/KA4KA4/TryHackMe/assets/101402676/32f9498e-3d90-466f-a133-57b5a5f775d6)
+
+
+
+
+then run file with sudo command 
+
+
+
+
+
+![14](https://github.com/KA4KA4/TryHackMe/assets/101402676/530d0b7e-2fb5-4cea-8e63-300086c4484f)
+
+
+
+
+
+now we are root 
+
+
+
+
+open root file to get the flag 
+
+
+
+
+
+
+
+![15](https://github.com/KA4KA4/TryHackMe/assets/101402676/aa3a0921-3a3d-48db-9312-d4d48116c450)
 
 
 
