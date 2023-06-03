@@ -85,6 +85,16 @@ it seems like this python file, and we can read that , lets write sudo -l to see
 
 
 
+run bak.py file with sudo command 
+
+
+
+
+
+![10](https://github.com/KA4KA4/TryHackMe/assets/101402676/cc37bacc-5068-4cf2-a5db-f4825d7c8b56)
+
+
+
 
 
 
