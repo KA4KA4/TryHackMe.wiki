@@ -81,6 +81,7 @@ lets open bak.py file
 it seems like this python file, and we can read that , lets write sudo -l to see privilage of this user 
 
 
+![9](https://github.com/KA4KA4/TryHackMe/assets/101402676/ac40c4e9-f23c-47b4-9145-ad0bf7ce20d7)
 
 
 
