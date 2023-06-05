@@ -218,7 +218,28 @@ username === "siemDev" && password === "california"
 
 
 
-and we got access, write ls and will see 
+
+
+
+and we got access, write ls command and you will see 3 galaries , transfer these to my machine 
+
+write (mget *)
+
+
+
+
+
+
+
+
+![16](https://github.com/KA4KA4/TryHackMe/assets/101402676/9ec72c75-ad0f-4810-a2cc-769c36e5a1ac)
+
+
+
+
+
+
+
 
 
 
