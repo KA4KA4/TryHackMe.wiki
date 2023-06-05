@@ -191,7 +191,7 @@ open (dev.js)
 
 
 
-another something intersting . the last of this page has credential and new path. open the path 
+another something intersting . the last of this page has credential and new path. open the path and we will use this credential later.
 
 
 
@@ -201,7 +201,28 @@ another something intersting . the last of this page has credential and new path
 
 
 
-this note told that ftp protocol is working on this machine, itried default credentialbut not valid , we need crediential
+this note told that ftp protocol is working on this machine, i tried default credential but not valid, we need crediential 
+remember the last page we see username and password we can use this for access ftp 
+
+
+username === "siemDev" && password === "california"
+
+
+
+
+
+
+![15](https://github.com/KA4KA4/TryHackMe/assets/101402676/ed4e5897-3b16-47b2-9f43-46201bd8a33c)
+
+
+
+
+
+and we got access, write ls and will see 
+
+
+
+
 
 
 
