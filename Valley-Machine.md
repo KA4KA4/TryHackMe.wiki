@@ -135,6 +135,7 @@ all of this paths after static path, open ech path you will see all of this this
 
 
 
+![10](https://github.com/KA4KA4/TryHackMe/assets/101402676/86d38678-96d5-468c-a93c-738136f58660)
 
 
 
