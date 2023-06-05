@@ -228,9 +228,14 @@ and we got access, write ls command and you will see 3 PCAP file.
 
 What is PCAP?
 
-this application programming interface (API) that can store traffic live data into file this can log data from layers 2-7 osi model. Network analyzers like Wireshark create .pcap files to collect and record packet data from a network. PCAP comes in a range of formats including Libpcap, WinPcap, and PCAPng. this used to identify rogue DHCP servers, monitor, detecting malware, DNS resolution, and incident response. 
+this application programming interface (API) that can store traffic live data into file this can log data from layers 2-7 osi model. Network analyzers like Wireshark create .pcap files to collect and record packet data from a network. this used to identify rogue DHCP servers, monitor, detecting malware, DNS resolution, and incident response.
 
+there are many different types of PCAP files, including:
 
+Libpcap
+WinPcap
+PCAPng
+Npcap
 
 
 
@@ -255,9 +260,31 @@ write (mget *)
 
 
 
-after transfer these to our system we need to analysis , i used strings command to see something interesting but nthing, we can use this with wireshark tool .
+after transfer these to our system we need to analysis, i used strings command to see something interesting but nothing, we can use this with Wireshark tool.i already open first file but nothing intrastent. 
+
+write (Wireshark siemHTTP2.pcapng)
 
 
+
+
+![17](https://github.com/KA4KA4/TryHackMe/assets/101402676/6c83a120-d93b-41a8-85c6-39637b12f8b0)
+
+
+
+
+
+
+
+wireshark tool will open, search /index.html
+
+
+
+
+
+![18](https://github.com/KA4KA4/TryHackMe/assets/101402676/704a1204-b011-47d9-ad75-73e14d3cb683)
+
+
+right click > follow > http stream 
 
 
 
