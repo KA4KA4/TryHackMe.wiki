@@ -102,6 +102,19 @@ open third directory :
  
 
 
+note that there is file called note.txt, open it :
+
+
+
+
+
+![8](https://github.com/KA4KA4/TryHackMe/assets/101402676/dd1d6a50-93a7-4c9f-9bf6-81f21a110596)
+
+
+
+
+
+
 
 
 
