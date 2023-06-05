@@ -313,6 +313,55 @@ lets try access with this user credential via ssh protocol
 
 
 
+![20](https://github.com/KA4KA4/TryHackMe/assets/101402676/fd8b3f33-208a-4fbb-b335-85667d49a939)
+
+
+
+
+
+
+write ls command and open user.txt file 
+
+
+![21](https://github.com/KA4KA4/TryHackMe/assets/101402676/46cf34cc-67fb-412b-bc3c-85e5c2d006f8)
+
+
+
+
+
+
+Boooom, we get first flag 👍 
+
+
+Flag (THM{k@l1_1n_th3_v@lley})
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
