@@ -160,3 +160,24 @@ this login page this is goood
 
 
 
+
+
+
+
+
+
+
+advice for you :- when you see login page you should see source code page too and focus on anything ended with js extention 
+
+
+
+
+open (dev.js)
+![12](https://github.com/KA4KA4/TryHackMe/assets/101402676/e8e0c3ae-6b85-4472-b3e1-f0f226d8614c)
+
+
+
+
+
+
+
