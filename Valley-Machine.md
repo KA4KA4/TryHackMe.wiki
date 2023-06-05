@@ -238,6 +238,7 @@ write (mget *)
 
 
 
+after transfer these to our system we need to analysis , i used strings command to see something interesting but nthing, we can use this with wireshark tool .
 
 
 
