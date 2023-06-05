@@ -284,10 +284,23 @@ wireshark tool will open, search /index.html
 ![18](https://github.com/KA4KA4/TryHackMe/assets/101402676/704a1204-b011-47d9-ad75-73e14d3cb683)
 
 
+
+
+
 right click > follow > http stream 
 
 
+![19](https://github.com/KA4KA4/TryHackMe/assets/101402676/8db5672b-d06d-4d5e-8ae1-d64e637ba39e)
 
+
+
+
+
+
+we will see user credential.
+
+uname=valleyDev & psw=ph0t0s1234
+ 
 
 
 
