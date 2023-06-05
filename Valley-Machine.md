@@ -143,6 +143,18 @@ all of this paths after static path, open ech path you will see all of this this
 
 
 
+new path yessssss , open it 
+
+
+
+
+![11](https://github.com/KA4KA4/TryHackMe/assets/101402676/99aedcaf-d38a-452f-9083-c9ebdd2d308e)
+
+
+
+
+
+this login page this is goood
 
 
 
