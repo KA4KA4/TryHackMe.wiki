@@ -238,6 +238,9 @@ PCAPng
 Npcap
 
 
+read this link for more informations (https://www.comparitech.com/net-admin/pcap-guide/)
+
+
 
 
 
@@ -301,6 +304,13 @@ we will see user credential.
 
 uname=valleyDev & psw=ph0t0s1234
  
+
+
+
+
+
+lets try access with this user credential via ssh protocol 
+
 
 
 
