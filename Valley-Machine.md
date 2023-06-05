@@ -221,7 +221,24 @@ username === "siemDev" && password === "california"
 
 
 
-and we got access, write ls command and you will see 3 galaries , transfer these to my machine 
+and we got access, write ls command and you will see 3 PCAP file.
+
+
+
+
+What is PCAP?
+
+this application programming interface (API) that can store traffic live data into file this can log data from layers 2-7 osi model. Network analyzers like Wireshark create .pcap files to collect and record packet data from a network. PCAP comes in a range of formats including Libpcap, WinPcap, and PCAPng. this used to identify rogue DHCP servers, monitor, detecting malware, DNS resolution, and incident response. 
+
+
+
+
+
+
+
+
+
+transfer these to my machine 
 
 write (mget *)
 
