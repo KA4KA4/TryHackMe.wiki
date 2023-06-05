@@ -201,6 +201,11 @@ another something intersting . the last of this page ha new path. open ne path
 
 
 
+this note told that ftp protocol is working on this machine, itried default credentialbut not valid , we need crediential
+
+
+
+
 
 
 
