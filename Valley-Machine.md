@@ -182,7 +182,7 @@ open (dev.js)
 
 
 
-![13](https://github.com/KA4KA4/TryHackMe/assets/101402676/3857fa61-4217-466c-92e3-1fd0c349db54)
+![13](https://github.com/KA4KA4/TryHackMe/assets/101402676/870d0099-73ae-4ca5-9473-0e9c143dd520)
 
 
 
