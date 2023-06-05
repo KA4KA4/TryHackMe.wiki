@@ -1,0 +1,110 @@
+Hello, Let's get straight to the point
+
+
+
+first i start scanning with nmap tool 
+
+
+
+![1](https://github.com/KA4KA4/TryHackMe/assets/101402676/f63f69a7-c8a5-46b2-916e-ff4ba6ba453f)
+
+
+
+there are 2 ports open on this machine 
+
+
+
+
+
+try another tool called rustscan 
+
+
+
+![2](https://github.com/KA4KA4/TryHackMe/assets/101402676/c05bf63a-5bbb-4d49-bec2-27e07c417257)
+
+
+
+
+this tool disply 3 ports open . Cool 
+
+
+
+
+next step is brute force directory that listed on machine by gobuster tool 
+
+
+write (gobuster dir -u http://10.10.231.79 -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt)
+
+
+
+
+
+
+
+![3](https://github.com/KA4KA4/TryHackMe/assets/101402676/a85fa783-7b25-4338-a46c-5fed3c4f32bb)
+
+
+
+
+
+
+
+there are 3 directory paths, open every directory an lets see What do they have
+
+
+
+after open the first directory :
+
+
+
+![4](https://github.com/KA4KA4/TryHackMe/assets/101402676/428bed17-2e1c-45ff-af84-6ef850c802dc)
+
+
+
+
+click on (gallery.html) and let's see :
+
+
+
+![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/f2a4fd91-b883-40a2-93df-5c28c55e5209)
+
+
+
+there are some picture and i tried open any gallery but nothing intrastent. it return to home page.
+
+
+
+
+open second directory :
+
+
+
+
+![6](https://github.com/KA4KA4/TryHackMe/assets/101402676/3fcce815-c2ca-43ce-8203-8e92a85ba82d)
+
+
+
+nothing intrastent
+
+
+
+
+open third directory :
+
+
+
+
+![7](https://github.com/KA4KA4/TryHackMe/assets/101402676/920f6a96-8b29-4fb3-b7f3-67cd315608bd)
+
+
+
+
+ 
+
+
+
+
+
+
+
+
