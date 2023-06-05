@@ -181,7 +181,24 @@ open (dev.js)
 
 
 
-another something intersting . the last of this page ha new path 
+
+![13](https://github.com/KA4KA4/TryHackMe/assets/101402676/3857fa61-4217-466c-92e3-1fd0c349db54)
+
+
+
+
+
+
+
+
+another something intersting . the last of this page ha new path. open ne path 
+
+
+
+![14](https://github.com/KA4KA4/TryHackMe/assets/101402676/7fee43ad-3722-45ca-86cb-03a43aebf1a6)
+
+
+
 
 
 
