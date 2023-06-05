@@ -191,7 +191,7 @@ open (dev.js)
 
 
 
-another something intersting . the last of this page ha new path. open ne path 
+another something intersting . the last of this page has credential and new path. open the path 
 
 
 
