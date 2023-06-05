@@ -118,6 +118,21 @@ i think this message for me, open another file this returned to home page.
 
 
 
+get back to static and brute force directory 
+
+
+
+![9](https://github.com/KA4KA4/TryHackMe/assets/101402676/10d707eb-a003-418b-92b6-35c1162febfb)
+
+
+
+
+
+all of this paths after static path, open ech path you will see all of this this gallery , open the last path called /00 you will find something intersting :
+
+
+
+
 
 
 
