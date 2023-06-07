@@ -492,6 +492,15 @@ su valley
 
 
 
+now write cat etc/crontab
+
+![34](https://github.com/KA4KA4/TryHackMe/assets/101402676/86311bef-265c-42d1-a255-fefb543890f7)
+
+
+
+
+
+
 
 
 
