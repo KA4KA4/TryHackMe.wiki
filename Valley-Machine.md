@@ -418,6 +418,14 @@ for more informations >>> https://upx.github.io/
 
 
 
+after understanding upx , compress file :-
+
+![27](https://github.com/KA4KA4/TryHackMe/assets/101402676/44078d30-397f-4b80-86b0-4f7a9922f11a)
+
+
+
+
+
 
 
 
