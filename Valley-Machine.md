@@ -404,7 +404,22 @@ strings valleyAuthenticator
 
 there are alot of data displaies, but note last word something called UPX: 
 
+
+
 ![26](https://github.com/KA4KA4/TryHackMe/assets/101402676/f38917ad-a444-463c-9070-1e24eef2fa2e)
+
+
+
+UPX((Ultimate Packer for executables) is way that compress files in operating systems, it minimizes file sizes to 50% or 70%, upx used algorithm called ucl .
+
+
+for more informations >>> https://upx.github.io/
+
+
+
+
+
+
 
 
 
