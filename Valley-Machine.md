@@ -522,10 +522,62 @@ now find writable files then search base64
 
 
 
+now we will 
+-add our payload in this file, we can get it from revshells.com by write our ip machine and detect python3#2 
+-open another terminal and write 
+  nc -nvlp 1234
+
+
+
+![37](https://github.com/KA4KA4/TryHackMe/assets/101402676/3c59b674-a42a-447b-b286-82ea242706bd)
 
 
 
 
+
+
+![38](https://github.com/KA4KA4/TryHackMe/assets/101402676/6bf9f475-9d99-47b4-9f9e-cf995c2cb570)
+
+
+
+
+
+
+![39](https://github.com/KA4KA4/TryHackMe/assets/101402676/4c7af8a9-b7fd-4ba9-9297-df5a108128aa)
+
+
+
+wait until get root  shell
+
+
+
+
+![40](https://github.com/KA4KA4/TryHackMe/assets/101402676/2343e07d-dd09-43b9-9dbb-71ab854b7442)
+
+
+
+
+now we are root, open root.txt file and we will get root flag 
+
+
+
+
+
+
+
+![41](https://github.com/KA4KA4/TryHackMe/assets/101402676/daee0e13-9960-4280-974f-f5dc46aab935)
+
+
+
+flag >> THM{v@lley_0f_th3_sh@d0w_0f_pr1v3sc}
+
+
+
+
+
+💯 🥇 
+
+thankyou
 
 
 
