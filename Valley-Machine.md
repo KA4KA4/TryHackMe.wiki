@@ -499,7 +499,17 @@ now write cat etc/crontab
 
 
 
-file /photos/script/photosEncrypt.py The code you provided is written in Python 3 and uses the base64 module to encode image files. It first specifies the path to an image file, reads its contents, and then encodes the image data in Base64 format. The resulting encoded data is then written to an output file. This process is repeated for six different image files, with each file being named and numbered according to its sequence in the loop. The resulting encoded image files are stored in a folder called "photoVault" within the "photos" folder.
+open file in path /photos/script/photosEncrypt.py 
+
+
+
+![35](https://github.com/KA4KA4/TryHackMe/assets/101402676/5c4150da-36ab-465e-9791-1fe8df0555f9)
+
+
+
+
+
+The code provided is written in Python 3 and uses the base64 module to encode image files. It first specifies the path to an image file, reads its contents, and then encodes the image data in Base64 format. The resulting encoded data is then written to an output file. This process is repeated for six different image files, with each file being named and numbered according to its sequence in the loop. The resulting encoded image files are stored in a folder called "photoVault" within the "photos" folder.
 
 
 
