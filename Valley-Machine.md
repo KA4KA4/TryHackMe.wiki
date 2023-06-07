@@ -337,6 +337,9 @@ Flag (THM{k@l1_1n_th3_v@lley})
 
 
 
+***
+
+second flag we need to get root user to open root.txt file 
 
 
 
@@ -344,13 +347,64 @@ Flag (THM{k@l1_1n_th3_v@lley})
 
 
 
+after search on anything interesting i found file called (alleyAuthenticator) in home 
+
+
+
+
+![22](https://github.com/KA4KA4/TryHackMe/assets/101402676/931d5cc2-0fea-4be7-b138-7d1984938a13)
 
 
 
 
 
 
+when open alleyAuthenticator file it has unreadable data so we need transfer file to our machine maybe can help us 
 
+
+open hhtp server in terminal machine :-
+
+![23](https://github.com/KA4KA4/TryHackMe/assets/101402676/e22238a8-e5e0-4e50-8f95-fdffc34738e8)
+
+
+
+
+
+
+write in my terminal system :-
+
+wget 10.10.173.185:5000/valleyAuthenticator
+
+
+
+![24](https://github.com/KA4KA4/TryHackMe/assets/101402676/540348c6-b371-40c5-bdca-e88b2a75d0a0)
+
+
+
+
+now we get file in our system machine 
+
+
+
+
+
+now we need to analyze this file, the first thing wehn analyze is use (strings) command to Display all printable strings in a single file. write :-
+
+strings valleyAuthenticator
+
+
+
+
+
+![25](https://github.com/KA4KA4/TryHackMe/assets/101402676/71bc4513-48ef-458e-8471-1bea9d6c5b53)
+
+
+
+
+
+there are alot of data displaies, but note last word something called UPX: 
+
+![26](https://github.com/KA4KA4/TryHackMe/assets/101402676/f38917ad-a444-463c-9070-1e24eef2fa2e)
 
 
 
