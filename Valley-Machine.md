@@ -454,8 +454,34 @@ now use any text editor to read output, i used subl
 
 
 
- 
+now search on anything related with user i found md5 hash 
 
+
+
+![31](https://github.com/KA4KA4/TryHackMe/assets/101402676/e738201b-ec69-4e92-a8d0-e84631966480)
+
+
+
+
+
+
+open crackstation online tool and paste hashed
+
+
+
+
+![32](https://github.com/KA4KA4/TryHackMe/assets/101402676/ed19de61-4069-467d-85a0-5946781057eb)
+
+
+
+nnow we have new credential 
+
+username = valley & password = liberty123
+
+
+switchuser by su command 
+
+su valley
 
 
 
