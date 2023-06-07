@@ -427,6 +427,41 @@ after understanding upx , compress file :-
 
 
 
+write 
+
+strings valleyAuthenticator  > file 
+
+
+
+![28](https://github.com/KA4KA4/TryHackMe/assets/101402676/998feaf2-298a-4bb1-af93-f9fc7d0b6205)
+
+
+
+i used > file to transfer output to text file called file.
+
+
+
+now use any text editor to read output, i used subl 
+
+
+
+![30](https://github.com/KA4KA4/TryHackMe/assets/101402676/f9a9c844-4bc8-4b23-bd31-a48ffa36eee4)
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
 
 
 
