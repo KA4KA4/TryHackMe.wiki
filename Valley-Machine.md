@@ -514,6 +514,10 @@ The code provided is written in Python 3 and uses the base64 module to encode im
 
 
 
+now find writable files then search base64 
+
+![36](https://github.com/KA4KA4/TryHackMe/assets/101402676/d49ef90e-55cd-4f70-acb7-9bf88803ac9b)
+
 
 
 
