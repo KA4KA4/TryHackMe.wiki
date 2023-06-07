@@ -485,6 +485,10 @@ su valley
 
 
 
+![33](https://github.com/KA4KA4/TryHackMe/assets/101402676/6f561a0a-3f62-46d2-8ad6-f3efec8e2c1f)
+
+
+
 
 
 
