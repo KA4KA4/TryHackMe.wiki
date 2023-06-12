@@ -78,6 +78,10 @@ Answer >>> Simple Image Gallery
 
 
 
+now we need to find any exploitation for this CMS but first let's brute directories 
+
+
+
 
 
 
