@@ -353,3 +353,47 @@ Answer >>> a228b12a08b6527e7978cbe5d914531c
 
 
 
+****
+
+
+now we need to switch user to privilege esclations, after alot of search i found file has credentials.
+
+
+
+
+
+
+![18](https://github.com/KA4KA4/TryHackMe/assets/101402676/c02de26b-2c93-4e1f-8feb-70e4dd144577)
+ 
+
+
+
+i tried access any user but nothing yet, i found another file 
+
+
+
+
+
+![19](https://github.com/KA4KA4/TryHackMe/assets/101402676/54a78306-eeb3-4ffd-bc9b-167038287c49)
+
+
+this file has logs of user, it displays credential information
+
+
+
+
+ write
+
+su mike
+password >>> b3stpassw0rdbr0xx
+
+
+
+
+![20](https://github.com/KA4KA4/TryHackMe/assets/101402676/a53fe859-dabe-4094-8bd9-7ebd1c46dd89)
+
+
+
+
+
+
