@@ -170,3 +170,18 @@ write subl php-reverse-shell.php
 
 
 
+
+
+open another terminal and write :-
+
+nc -nvlp 1234  note this port is that write in 
+
+
+
+
+
+
+
+
+
+
