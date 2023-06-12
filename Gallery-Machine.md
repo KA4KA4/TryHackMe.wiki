@@ -308,3 +308,48 @@ write (use gallery_db)
 
 
 
+now write ( show tables; )
+
+
+
+
+
+
+![16](https://github.com/KA4KA4/TryHackMe/assets/101402676/a74a66a7-3b97-47da-938a-e68e012e7719)
+
+
+
+
+
+
+
+now select all informations from users columns 
+
+
+
+write ( select * from users; )
+
+
+
+
+
+
+
+
+
+![17](https://github.com/KA4KA4/TryHackMe/assets/101402676/c7c0ac77-4e1d-4edf-84b1-75e5a83fc637)
+
+
+
+
+
+
+Q- What's the hash password of the admin user?
+
+Answer >>> a228b12a08b6527e7978cbe5d914531c
+
+
+
+
+
+
