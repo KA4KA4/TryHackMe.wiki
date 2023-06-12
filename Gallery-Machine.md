@@ -46,7 +46,25 @@ this is login page and loks like this CMS
 
 
 
-what is CMS >>> stands for content management sytem 
+what is CMS >>> stands for content management system, CMS simplifies the task of website management for non-technical users, allowing them to easily create, edit and publish content to their website without needing to hire a web developer.
+-examples of popular CMS platforms include:
+   WordPress
+   Drupal
+   Joomla!
+   Magento
+   Squarespace
+   Wix
+   Ghost
+   Contentful
+   Shopify
+   Webflow
+
+for more informations follow this link  https://www.optimizely.com/optimization-glossary/content-management-system/
+
+
+
+
+
 
 
 
