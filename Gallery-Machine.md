@@ -78,13 +78,31 @@ Answer >>> Simple Image Gallery
 
 
 
-now we need to find any exploitation for this CMS but first let's brute directories 
+now we need to find any exploitation for this CMS ,i used searchsploit command and already find cross site scripting but not work 
+
+
+
+command >>> searchsploit Simple Image Gallery
+
+
+
+
+![3](https://github.com/KA4KA4/TryHackMe/assets/101402676/85ee5846-e01d-4b12-9be8-f3968d08e0a5)
 
 
 
 
 
 
+
+
+
+and i tried brute force the login page but not work too 
+
+
+
+
+and i tried sql injection to bypass authentication  
 
 
 
