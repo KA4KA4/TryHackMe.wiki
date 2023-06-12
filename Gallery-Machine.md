@@ -230,3 +230,33 @@ after write command and write id we faund this is www-data user, this default us
 
 
 
+
+so we need to switch to another user but we can do this if we have credentials. i tried search in database configurations  and finally found initialize.php
+
+
+
+
+
+
+
+
+![12](https://github.com/KA4KA4/TryHackMe/assets/101402676/6306cbb2-b5c8-4a80-827b-83975910b0c6)
+
+
+
+
+
+open initialize.php file 
+
+
+
+
+
+
+![13](https://github.com/KA4KA4/TryHackMe/assets/101402676/ea98e7dd-44b7-4ce0-a25f-43cf576d0133)
+
+
+ 
+
+
+
