@@ -231,7 +231,7 @@ after write command and write id we faund this is www-data user, this default us
 
 
 
-so we need to switch to another user but we can do this if we have credentials. i tried search in database configurations  and finally found initialize.php
+so we need to switch to another user but we can do this if we have credentials. i tried search in configurations of database and finally found initialize.php
 
 
 
@@ -257,6 +257,54 @@ open initialize.php file
 
 
  
+
+
+
+username      >>> gallery_user
+password      >>> passw0rd321
+database name >>> gallery_db
+
+
+
+now we can access with this credential into datyabase 
+
+
+
+
+
+
+write (mysql -u gallery_user -p )
+
+
+
+
+
+![14](https://github.com/KA4KA4/TryHackMe/assets/101402676/3fad0bc2-f8ca-42ca-b54e-025ff99f6eac)
+
+
+
+
+
+
+
+
+now switch to the name of database 
+
+
+
+write (use gallery_db)
+
+
+
+
+
+
+![15](https://github.com/KA4KA4/TryHackMe/assets/101402676/c8455773-e0d8-48e8-b8d4-871f3c13a93b)
+
+
+
+
+
 
 
 
