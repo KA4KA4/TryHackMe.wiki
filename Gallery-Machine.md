@@ -172,15 +172,60 @@ write subl php-reverse-shell.php
 
 
 
+
+
+
+![9](https://github.com/KA4KA4/TryHackMe/assets/101402676/5521ea94-0722-470f-afda-6747d59550b8)
+
+
+
+change to your ip address and check ports 
+
+
+
 open another terminal and write :-
 
-nc -nvlp 1234  note this port is that write in 
+nc -nvlp 1234  note  this port is that write in shell file 
 
 
 
 
 
 
+![10](https://github.com/KA4KA4/TryHackMe/assets/101402676/ebe6141f-409e-439c-a7ab-636f2a6b847c)
+
+
+
+
+
+
+
+
+
+
+
+
+now go to  website and uploade shell 
+
+
+
+
+
+
+
+
+![11](https://github.com/KA4KA4/TryHackMe/assets/101402676/ead66bdd-7402-47b5-b8dc-93da171a20da)
+
+
+
+
+
+
+now we get shell, we can write python3 -c 'import pty;pty.spawn("/bin/bash")'   which uses Python to spawn a better featured bash shell
+
+
+
+after write command and write id we faund this is www-data user, this default user and use by default for normal operation, The web server process can read, write, and execute files owned by the 'www-data' user and this user has limitid privilages 
 
 
 
