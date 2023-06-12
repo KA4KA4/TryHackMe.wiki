@@ -396,4 +396,40 @@ password >>> b3stpassw0rdbr0xx
 
 
 
+now we are on mike user, goto home/mike and open user.txt to answer question 
 
+
+
+
+![21](https://github.com/KA4KA4/TryHackMe/assets/101402676/a0d7b527-20f7-4ce7-bce2-1c4a49980a00)
+
+
+
+
+
+
+Q-What's the user flag?
+
+
+Answer >>> THM{af05cd30bfed67849befd546ef}
+
+
+
+
+
+
+****
+
+
+now write sudo -l 
+
+
+
+
+
+![22](https://github.com/KA4KA4/TryHackMe/assets/101402676/9dbf42de-4a8e-4c21-ba51-2dd7fffc5e0c)
+
+
+
+
+this open without ask for password, thats good 
