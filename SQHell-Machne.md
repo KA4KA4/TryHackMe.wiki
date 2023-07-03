@@ -30,7 +30,7 @@ two ports are open . use another tool to check that two ports are open. rustscan
 
 
 
-now weare make sured about just two ports are open  
+now we are making sure about just two ports are open.  
 
 
 
@@ -42,8 +42,7 @@ now weare make sured about just two ports are open
 
 
 
-the next step is open browser and add Ip address we will see There is login and register page there. Lets see login page first
- as following :
+the next step is open browser and add Ip address we will see There is login and register page there. Let's see login page first as following:
 
 
 
