@@ -108,7 +108,114 @@ result is the first flag . tatataaaaaaaaaaa
 
 
 
-last Flag is dump all of data by using dump arguments in sqlmap 
+- FLAG 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+****
+
+
+
+
+
+last Flag5 we can find it with Easly by is dump all of data by using dump arguments in SQLmap 
 
 
 
@@ -120,6 +227,15 @@ sqlmap -u http://10.10.48.140/post?id=2 --dump
 
 
 ![last](https://github.com/KA4KA4/TryHackMe/assets/101402676/d675e3f4-5407-4e96-907e-8077d49fa21d)
+
+
+
+
+
+
+
+
+now we find flag5 
 
 
 
