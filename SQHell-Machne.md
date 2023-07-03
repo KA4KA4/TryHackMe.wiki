@@ -63,6 +63,50 @@ the next step is open browser and add Ip address we will see There is login and 
 
 
 
+- now we will try to break authentication of login page. we need to break syntax and make condition after username. it will be as following. 
+  admin' or 1=1-- - 
+  note that end of query will be -- - it's comment and used for knowing database the end of query 
+
+
+now add query and break symtax 
+
+
+
+
+![4](https://github.com/KA4KA4/TryHackMe/assets/101402676/48079f91-18e5-43ee-9752-7d2627d686e4)
+
+
+
+
+
+
+
+
+result is the first flag . tatataaaaaaaaaaa
+
+
+
+
+
+
+![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/63a0767c-f74f-4449-801f-cb7dab94c134)
+
+
+
+
+
+- Flag 1
+ THM{FLAG1:E786483E5A53075750F1FA792E823BD2}
+
+
+
+
+
+
+
+****
+
+
 
 
 
