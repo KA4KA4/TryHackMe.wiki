@@ -178,7 +178,9 @@ its false . next step is break syntax and add ' as following
 
 
 
+its become true. now what we ant do is create some Boolean logic based on database and we know that the database has table named flag. so if we able to build a large enough statement where it should pull information, we should be able to kick a false statement.  false statement is actually mean that there is something existing. so, in this case true means we have error it out 
 
+we will be going to write statement just like we did earlier. we will write union select and lets say 1 exist and save from table called flag and then where the flag is like and we will say 
  
 
 
