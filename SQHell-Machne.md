@@ -113,32 +113,73 @@ result is the first flag . tatataaaaaaaaaaa
 
 
 
+after searching a lot go to  terms and condition in home page 
+
+
+
+![9](https://github.com/KA4KA4/TryHackMe/assets/101402676/b9e083e9-eaeb-4763-bfe3-a4190f53dd4d)
+
+
+
+note that this is message on page indicate website is log ip address of client. this mean e cn use X-Forwarded-For header  
+
+ the IP address of the client will not be the same as the IP address of the original client because the client is connecting to a web server through an HTTP proxy or load balancer.  X-Forwarded-For header is used to indicate original ip address of client. 
+
+
+
+
+****
+
+
+
+
+- FLAG 3
+
+
+
+
+the flag 3 is actually Boolean based SQL Injection. there's a few things you can do here to determine sql injection. goto register page 
+
+
+
+![10](https://github.com/KA4KA4/TryHackMe/assets/101402676/640298d4-e332-4cd1-9136-bb8d9d0a2bf3)
+ 
 
 
 
 
 
+but we know that there's user called admin already exist on database. so having username admin s true statement. so usually when trying validate user agent on database you are going to be adding some additional information in URL which is usually going to be checking the user after question mark. 
+
+
+
+now open source page and search parameter comes after register and we find 
 
 
 
 
 
+![11](https://github.com/KA4KA4/TryHackMe/assets/101402676/3c7212ea-83cd-4320-9f29-e6a6da296eb1)
+
+
+
+now add Ip address and path with parameter as following:
+
+
+http://10.10.61.118/register/user-check?username=admin
+
+
+its false . next step is break syntax and add ' as following 
 
 
 
 
+![13](https://github.com/KA4KA4/TryHackMe/assets/101402676/422658b8-2c47-4145-9a76-5b6bbb616fde)
 
 
 
 
-
-
-
-
-
-
-
-
+ 
 
 
 
