@@ -53,4 +53,21 @@ no add to subdomains to ets/hosts file
 
 
 
+****
+
+
+
+
+
+now go to the browser and add https://support.futurevera.thm
+
+
+
+
+![7](https://github.com/KA4KA4/TryHackMe/assets/101402676/be2aa488-39b3-4a93-96ad-37fea46d855e)
+
+
+
+
+
 
