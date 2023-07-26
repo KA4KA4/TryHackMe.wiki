@@ -70,4 +70,4 @@ now go to the browser and add https://support.futurevera.thm
 
 
 
-
+accept the request and go to lock mark that beside url connection not secure > more information > view certificate
