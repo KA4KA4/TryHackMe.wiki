@@ -70,4 +70,18 @@ now go to the browser and add https://support.futurevera.thm
 
 
 
-accept the request and go to lock mark that beside url connection not secure > more information > view certificate
+accept the request and go to lock mark that beside url connection not secure > more information > view certificate 
+
+
+
+![8](https://github.com/KA4KA4/TryHackMe/assets/101402676/d4065b9f-3170-4217-b8af-0de700756966)
+
+
+
+
+we will see information about another subdomain. add new subdomain to /etc/hosts file 
+
+
+
+
+![9](https://github.com/KA4KA4/TryHackMe/assets/101402676/1c7fd3ce-b694-4340-a6c3-298efb72af19)
