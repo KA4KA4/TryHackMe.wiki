@@ -39,3 +39,18 @@ ffuf -u https://10.10.128.185/ -w /usr/share/wordlists/SecLists/Discovery/DNS/bi
 
 
 ![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/2042943c-9938-407b-b739-ca8986344c6b)
+
+
+
+****
+
+
+
+no add to subdomains to ets/hosts file 
+
+![6](https://github.com/KA4KA4/TryHackMe/assets/101402676/19488b3c-3abe-43f7-86a2-1edf4870a233)
+
+
+
+
+
