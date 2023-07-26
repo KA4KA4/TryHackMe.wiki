@@ -14,9 +14,28 @@ first in explain details of machine indicate that name of domain. we ill add in 
 
 
 
-now use rustscan tool to detect ports that open on machine 
+now use rustscan tool to detect ports that open on machine. 
 
 
 ![1](https://github.com/KA4KA4/TryHackMe/assets/101402676/66c0f7fa-7659-404f-ba42-bbe7e7849964)
 
-it indicates to 
+
+it indicates to there are 3 ports open on this machine and open with http and https and ssh . we will use https for accessing via browser. 
+
+
+****
+
+
+search for subdomains 
+
+
+use ffuf tool to get subdomains . 
+
+
+ffuf -u https://10.10.128.185/ -w /usr/share/wordlists/SecLists/Discovery/DNS/bitquark-subdomains-top100000.txt -H "Host: FUZZ.futurevera.thm"  -fs 4605
+
+
+
+
+
+![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/2042943c-9938-407b-b739-ca8986344c6b)
