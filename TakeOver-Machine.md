@@ -85,3 +85,26 @@ we will see information about another subdomain. add new subdomain to /etc/hosts
 
 
 ![9](https://github.com/KA4KA4/TryHackMe/assets/101402676/1c7fd3ce-b694-4340-a6c3-298efb72af19)
+
+
+
+
+****
+
+
+
+
+now write in browser http://secrethelpdesk934752.support.futurevera.thm
+
+
+now we have the flag 
+
+
+
+
+![10](https://github.com/KA4KA4/TryHackMe/assets/101402676/d6dc2677-de1b-44d6-8578-1b0965219b42)
+
+
+
+
+thank you 🥇 
