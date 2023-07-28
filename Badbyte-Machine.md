@@ -154,4 +154,25 @@ To crack ssh private key first use ssh2john for converting , run command /opt/jo
 ![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/5dc81f51-6754-41fb-a984-50231944b67e)
 
 
+now it transmitt to file called hash, open hash file :
 
+
+![6](https://github.com/KA4KA4/TryHackMe/assets/101402676/9abd6d38-b6db-412c-9a60-9cc1a1d1e5fb)
+
+
+now it's time to crack the hash by using john tool. run command john hash -w=/usr/share/wordlists/rockyou.txt
+
+
+
+
+![7](https://github.com/KA4KA4/TryHackMe/assets/101402676/a39a4814-e575-4108-b306-ba150d18e7ee)
+
+
+now we get password cupcake
+
+
+Answer >>> cupcake
+
+
+
+****
