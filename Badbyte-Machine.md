@@ -89,3 +89,16 @@ Answer is >>> ftp
 
 
 ****
+
+
+
+
+
+Task 2) Foothold
+
+ this task is using john the ripper tool, John the Ripper is an Open-Source password security auditing and password recovery tool available for many operating systems.
+
+
+
+- Q-
+
