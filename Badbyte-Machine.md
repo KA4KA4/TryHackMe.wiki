@@ -100,5 +100,58 @@ Task 2) Foothold
 
 
 
-- Q-
+- Q- What username do we find during the enumeration process?
+
+
+
+after i found ftp port in previous scan, login with non-standard port to access ftp. run command ftp 10.10.162.213 30024. with default credintial (username anonymous - password annonymous) then use ls 
+
+
+
+
+
+![3](https://github.com/KA4KA4/TryHackMe/assets/101402676/0309a36d-0268-4a47-a34b-582f9e66c175)
+
+
+
+indicate that there are two files inside ftp get that file in my terminal machine , run command get note.txt , then get id_rsa
+
+
+
+
+now we have two file in our machine , open note.txt
+
+
+
+![4](https://github.com/KA4KA4/TryHackMe/assets/101402676/d889b1e2-17e0-45ac-874b-fcf3b0dd80f7)
+
+
+
+owner leave message to me the he forget his password. Just let me store an ssh key here, and this is username errorcauser
+
+
+
+
+Answer >>> errorcauser
+
+
+
+****
+
+
+
+- Q- What is the passphrase for the RSA private key?
+
+
+
+we need to convert private key to hash, then use john to crack the hash.
+
+
+To crack ssh private key first use ssh2john for converting , run command /opt/john/ssh2john.py id_rsa > hash
+
+
+
+![5](https://github.com/KA4KA4/TryHackMe/assets/101402676/5dc81f51-6754-41fb-a984-50231944b67e)
+
+
 
