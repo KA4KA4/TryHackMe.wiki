@@ -183,7 +183,7 @@ Login with ssh:
 
 
 
- first we need to change permession of id_rsa file , run command chmod 600 id_rsa
+ first we need to change permission of id_rsa file , run command chmod 600 id_rsa
 
 
 
@@ -194,8 +194,23 @@ Login with ssh:
 
 
 
+now login with ssh protocol , run command 
+ssh errorcauser@10.10.139.255 -i id_rsa
+
+
+
+
+![9](https://github.com/KA4KA4/TryHackMe/assets/101402676/8a1733d4-304e-4533-8a01-69f47d0c0a0d)
+
+
+
+
+
 
 ****
+
+
+
 
 Task 4) Port Forwarding
 
