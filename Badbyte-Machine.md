@@ -179,8 +179,27 @@ Answer >>> cupcake
 
 
 
+Login with ssh:
+
+
+
+ first we need to change permession of id_rsa file , run command chmod 600 id_rsa
+
+
+
+![8](https://github.com/KA4KA4/TryHackMe/assets/101402676/9c718b36-2dfe-44ea-8249-b5f3f40e8477)
+
+
+
+
+
+
+
+****
 
 Task 4) Port Forwarding
 
+
+Port forwarding is a networking technique that allows inbound network traffic to be redirected from one IP address and port to another IP address and port . It is commonly used to enable remote access to devices or services on a private network from the internet.
 
 
