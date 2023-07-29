@@ -217,8 +217,24 @@ Task 4) Port Forwarding
 
 Port forwarding is a networking technique that allows inbound network traffic to be redirected from one IP address and port to another IP address and port . It is commonly used to enable remote access to devices or services on a private network from the internet.
 
-after login with ssh write ls command for display directories 
+
+
+after login with ssh write ls command for display directories then open note.txt
 
 
 
 ![10](https://github.com/KA4KA4/TryHackMe/assets/101402676/e1dc16e1-8d2c-4d65-91c6-22fdd1a6dea8)
+
+
+
+
+message says (Hi Error!
+I've set up a webserver locally so no one outside could access it.
+It is for testing purposes only.  There are still a few things I need to do like setting up a custom theme.
+You can check it out, you already know what to do.
+-Cth)
+
+
+this mean we need login to ssh with dynamic port forwarding.
+
+
